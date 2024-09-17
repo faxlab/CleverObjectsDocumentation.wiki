@@ -1,4 +1,4 @@
-### 1. CleverSlot Scene Component
+## 1. CleverSlot Scene Component
 This is the primary component added to an actor (e.g., a chair or bed) to define the slot that can be used. A CleverSlot claims the slot when it's available and allows actors to perform actions associated with it, such as sitting, sleeping, or interacting with other objects.
 
 ![image](https://github.com/user-attachments/assets/693a22ab-d90f-49c1-a260-2fbacbcd983f)
@@ -29,7 +29,7 @@ This is the primary component added to an actor (e.g., a chair or bed) to define
 
 ***
 
-### 2. CleverAction Object
+## 2. CleverAction Object
 This object defines the specific action to be executed when a CleverSlot is occupied, such as playing an animation or triggering game logic. Actions automatically start when the slot is claimed and can finish based on specified durations or when manually triggered.
 
 ![image](https://github.com/user-attachments/assets/c21d8775-164f-4390-82a5-a1bc665a9863) 
@@ -52,7 +52,7 @@ This object defines the specific action to be executed when a CleverSlot is occu
 
 ***
 
-### 3. CleverObjectsUser Component
+## 3. CleverObjectsUser Component
 
 This component is added to players or NPCs to enable interaction with CleverSlots. It contains a tag container that determines which slots the actor can interact with and manages the claiming and usage of slots.
 
@@ -79,14 +79,14 @@ This component is added to players or NPCs to enable interaction with CleverSlot
 
 ***
 
-### 4. CleverObjectsSubsystem
+## 4. CleverObjectsSubsystem
 
 The CleverObjectsSubsystem manages all active CleverSlots and handles the search and retrieval of available slots for actors. It maintains references to all slots within the game world and provides functionality to find available, occupied, or nearest slots based on various conditions.
 All needed functions are rerouted through CleverObjectsBPFuncLib Function library so you don't need to get the CleverObjectsSubsystem everytime.
 
 ![image](https://github.com/user-attachments/assets/ee936df3-6cfc-46c2-90a1-1d23aadecd49)
 
-## Subsystem Features:
+### Subsystem Features:
 
 AllUsersCanUseTags Container: Contains a set of tags that all users can use. This tag container can be updated at runtime to include additional tags that all users are allowed to use.
 
@@ -118,6 +118,7 @@ Functions to use:
 
 ## Interfaces:
 
+![image](https://github.com/user-attachments/assets/a5d9eaf7-4ca1-4bfa-8099-5051fd15889d)
 
 ### 1. CleverObjectsInterface
 Used by actors (such as beds or chairs) to add logic for whether a slot can be used by an actor. The interface is typically used to handle special conditions such as the time of day or other environmental factors.
@@ -126,9 +127,13 @@ Function:
 
 CanActorWithSlotsBeUsedByAnActor (bool): Checks whether the actor with slots can be used by a specific actor. For example, if it’s day, you may prevent a bed from being used.
 
+![image](https://github.com/user-attachments/assets/5386f58c-191c-4ab0-b7e4-02bd46b8bdb7)
+
 ### 2. CleverUserInterface
 Used by actors like NPCs or players to add custom logic when interacting with CleverSlots. This is typically used to check conditions such as whether the user has access to certain areas or if they meet specific requirements for using a slot.
 
 Function:
 
 CanUserUseCleverSlotOnAnActor (bool): Determines whether a user can interact with a specific slot based on various factors (e.g., can the user open all doors to reach the slot?).
+
+![image](https://github.com/user-attachments/assets/f41f622d-3afd-44b1-b40c-1be0ea99073b)
