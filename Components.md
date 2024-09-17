@@ -25,6 +25,11 @@ OnSlotOverlapped: Triggered when another object overlaps with the slot.
 ### 2. CleverAction Object
 This object defines the specific action to be executed when a CleverSlot is occupied, such as playing an animation or triggering game logic. Actions automatically start when the slot is claimed and can finish based on specified durations or when manually triggered.
 
+![image](https://github.com/user-attachments/assets/c21d8775-164f-4390-82a5-a1bc665a9863) 
+![image](https://github.com/user-attachments/assets/62e1b09e-6f6e-40be-835c-477c09cac13a)
+
+
+
 Settings:
 
 MySlot: The reference to the associated CleverSlot.
