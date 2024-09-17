@@ -1,6 +1,11 @@
 ### 1. CleverSlot Scene Component
 This is the primary component added to an actor (e.g., a chair or bed) to define the slot that can be used. A CleverSlot claims the slot when it's available and allows actors to perform actions associated with it, such as sitting, sleeping, or interacting with other objects.
 
+![image](https://github.com/user-attachments/assets/693a22ab-d90f-49c1-a260-2fbacbcd983f)
+![image](https://github.com/user-attachments/assets/f1f7b47a-25bc-4abc-8737-aac0d9832565)
+![image](https://github.com/user-attachments/assets/064d22e5-482d-4142-b279-da5a1e93f5e9)
+
+
 Settings:
 
 ActionClass: The class of the action performed when the slot is used.
