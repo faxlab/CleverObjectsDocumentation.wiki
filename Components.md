@@ -1,7 +1,3 @@
-Key Components
-
-***
-
 ### 1. CleverSlot Scene Component
 This is the primary component added to an actor (e.g., a chair or bed) to define the slot that can be used. A CleverSlot claims the slot when it's available and allows actors to perform actions associated with it, such as sitting, sleeping, or interacting with other objects.
 
