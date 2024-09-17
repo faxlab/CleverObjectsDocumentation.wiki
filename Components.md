@@ -37,17 +37,18 @@ This object defines the specific action to be executed when a CleverSlot is occu
 
 
 
-Settings:
+### Settings:
 
-MySlot: The reference to the associated CleverSlot.
-bIsActionStarted: A flag indicating if the action has started.
-Duration: The duration for the action.
-DurationVariance: The variance in action duration.
-Events:
+* MySlot: The reference to the associated CleverSlot.
+* bIsActionStarted: A flag indicating if the action has started.
+* Duration: The duration for the action.
+* DurationVariance: The variance in action duration.
 
-OnActionStart: Called when the action begins.
-OnActionFinish: Called when the action finishes.
-OnActionTick: Continuously triggered throughout the action (e.g., for updates every frame).
+### Events:
+
+* OnActionStart: Called when the action begins.
+* OnActionFinish: Called when the action finishes.
+* OnActionTick: Continuously triggered throughout the action (e.g., for updates every frame).
 
 ***
 
