@@ -6,7 +6,7 @@ Clever Objects facilitates dynamic behaviors where NPCs or players perform actio
 
 The system also allows developers to add additional conditions via interfaces, such as restricting the use of a bed during the day or ensuring users can unlock all doors leading to a Clever Object.
 
-How the Clever Objects Plugin Works:
+### How the Clever Objects Plugin Works:
 
 The Clever Objects plugin is a system for creating interactive object slots that can be used by both AI NPCs and players. It allows characters to perform actions like sitting, using a computer, or sleeping, with conditions managed via GameplayTags and custom logic.
 
