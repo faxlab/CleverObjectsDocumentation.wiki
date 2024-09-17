@@ -54,23 +54,28 @@ This object defines the specific action to be executed when a CleverSlot is occu
 
 ### 3. CleverObjectsUser Component
 
-
 This component is added to players or NPCs to enable interaction with CleverSlots. It contains a tag container that determines which slots the actor can interact with and manages the claiming and usage of slots.
 
-Settings:
+![image](https://github.com/user-attachments/assets/253be396-0563-44d1-8fe3-5888d960b88f)
+![image](https://github.com/user-attachments/assets/66065298-8b08-457c-a0f5-d0fda69cfa2e)
 
-CleverUserTags: Gameplay tags used by this user (e.g., "Engineer" or "Security").
-SlotMustHaveAllTags: The tags a slot must possess to be usable by this user.
-SlotMustHaveAnyTags: The tags the slot can have for partial compatibility.
-SlotsCantHaveTags: Tags the slot should not have to be used by this user.
-CleverSlotReference: Reference to the slot the user is attempting to use.
-ClaimedCleverSlotReference: Reference to the currently claimed slot.
-Event Dispatchers:
 
-OnUserClaimed: Triggered when the user claims a slot.
-OnUserOccupied: Triggered when the user occupies a slot.
-OnUserUnclaimed: Triggered when the user unclaims a slot.
-OnUserUnoccupied: Triggered when the user unoccupies a slot.
+
+### Settings:
+
+* CleverUserTags: Gameplay tags used by this user (e.g., "Engineer" or "Security").
+* SlotMustHaveAllTags: The tags a slot must possess to be usable by this user.
+* SlotMustHaveAnyTags: The tags the slot can have for partial compatibility.
+* SlotsCantHaveTags: Tags the slot should not have to be used by this user.
+* CleverSlotReference: Reference to the slot the user is attempting to use.
+* ClaimedCleverSlotReference: Reference to the currently claimed slot.
+
+### Event Dispatchers:
+
+* OnUserClaimed: Triggered when the user claims a slot.
+* OnUserOccupied: Triggered when the user occupies a slot.
+* OnUserUnclaimed: Triggered when the user unclaims a slot.
+* OnUserUnoccupied: Triggered when the user unoccupies a slot.
 
 ***
 
