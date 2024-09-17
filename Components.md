@@ -4,6 +4,7 @@ This is the primary component added to an actor (e.g., a chair or bed) to define
 ![image](https://github.com/user-attachments/assets/693a22ab-d90f-49c1-a260-2fbacbcd983f)
 ![image](https://github.com/user-attachments/assets/f1f7b47a-25bc-4abc-8737-aac0d9832565)
 ![image](https://github.com/user-attachments/assets/064d22e5-482d-4142-b279-da5a1e93f5e9)
+![image](https://github.com/user-attachments/assets/a0ff9e4d-b00f-4a51-a024-f0be6c9d1b5f)
 
 
 ### Settings:
