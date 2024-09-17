@@ -82,17 +82,56 @@ This component is added to players or NPCs to enable interaction with CleverSlot
 ### 4. CleverObjectsSubsystem
 
 The CleverObjectsSubsystem manages all active CleverSlots and handles the search and retrieval of available slots for actors. It maintains references to all slots within the game world and provides functionality to find available, occupied, or nearest slots based on various conditions.
+All needed functions are rerouted through CleverObjectsBPFuncLib Function library so you don't need to get the CleverObjectsSubsystem everytime.
 
-Subsystem Features:
+![image](https://github.com/user-attachments/assets/ee936df3-6cfc-46c2-90a1-1d23aadecd49)
 
-Tag Container: Contains a set of tags that all users can use.
-AllUsersCanUseTags: This tag container can be updated at runtime to include additional tags that all users are allowed to use.
+## Subsystem Features:
+
+AllUsersCanUseTags Container: Contains a set of tags that all users can use. This tag container can be updated at runtime to include additional tags that all users are allowed to use.
+
+***
+
+## CleverObjectsBPFuncLib Function Library
+
+![image](https://github.com/user-attachments/assets/5fc46062-fd9e-4d01-80ab-20eae776039a)
+
+
+Functions to use:
+
+### * UseCleverSlot
+Uses a CleverSlot with an actor, optionally overriding the duration.
+### * FindUsableCleverSlotsOnAnActor
+Finds usable CleverSlots on a specified actor.
+### * StopUsingCleverSlot
+Stops using a CleverSlot, with an option to specify if it was successful.
+### * FindActorsWithCleverSlots
+Finds actors with CleverSlots within a specified radius and other criteria.
+### * IsActorUsingCleverObject
+Checks if an actor is using a CleverObject.
+### * CanUserUseCleverSlot
+Checks if an actor can use a specified CleverSlot.
+### * StopAllCleverSlots
+Stops all CleverSlots, with an option to specify if it was successful.
+### * StopUsingCleverSlots
+Stops using multiple CleverSlots for multiple actors, with an option to specify if it was successful.
+### * UnclaimCleverSlots
+Unclaims multiple CleverSlots for multiple actors.
+### * GetAllCleverSlots
+Gets all CleverSlots.
+### * GetAvailableCleverSlots
+Gets available CleverSlots based on specified tags.
+### * GetOccupiedCleverSlots
+Gets occupied CleverSlots based on specified tags.
+### * FindActorsWithSlotsForSpecificActor
+Finds actors with slots for a specific actor within a specified radius and other criteria.
+### * GetClosestCleverSlotFromActorsWithSlots
+Gets the closest CleverSlot from a list of actors with slots based on a specified location.
 
 ***
 
-Interfaces
+## Interfaces:
 
-***
 
 ### 1. CleverObjectsInterface
 Used by actors (such as beds or chairs) to add logic for whether a slot can be used by an actor. The interface is typically used to handle special conditions such as the time of day or other environmental factors.
