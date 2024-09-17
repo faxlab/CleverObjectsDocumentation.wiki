@@ -1,0 +1,95 @@
+Key Components
+
+***
+
+### 1. CleverSlot Scene Component
+This is the primary component added to an actor (e.g., a chair or bed) to define the slot that can be used. A CleverSlot claims the slot when it's available and allows actors to perform actions associated with it, such as sitting, sleeping, or interacting with other objects.
+
+Settings:
+
+ActionClass: The class of the action performed when the slot is used.
+ActionDurationOverride: Optionally override the action's duration.
+ActionDurationVarianceOverride: Override variance in the action's duration.
+bCanBeUsedTwiceInARowBySameActor: Determines if the same actor can use the slot consecutively.
+AcceptableNavigationRadius: The radius for navigable area around the slot.
+bUseBoxCollision: Enable box collision for slot interactions.
+BoxCollisionSize: Specify the size of the box collision area.
+bAutoUseWhenClaimed: Automatically use the slot when claimed.
+bAutoUseOnlyAI: Restrict auto-use of the slot to AI characters only.
+Event Dispatchers:
+
+OnSlotOccupied: Triggered when the slot is occupied.
+OnSlotUnoccupied: Triggered when the slot is unoccupied.
+OnSlotClaimed: Triggered when the slot is claimed.
+OnSlotUnclaimed: Triggered when the slot is unclaimed.
+OnSlotOverlapped: Triggered when another object overlaps with the slot.
+
+***
+
+### 2. CleverAction Object
+This object defines the specific action to be executed when a CleverSlot is occupied, such as playing an animation or triggering game logic. Actions automatically start when the slot is claimed and can finish based on specified durations or when manually triggered.
+
+Settings:
+
+MySlot: The reference to the associated CleverSlot.
+bIsActionStarted: A flag indicating if the action has started.
+Duration: The duration for the action.
+DurationVariance: The variance in action duration.
+Events:
+
+OnActionStart: Called when the action begins.
+OnActionFinish: Called when the action finishes.
+OnActionTick: Continuously triggered throughout the action (e.g., for updates every frame).
+
+***
+
+3. CleverObjectsUser Component
+***
+
+This component is added to players or NPCs to enable interaction with CleverSlots. It contains a tag container that determines which slots the actor can interact with and manages the claiming and usage of slots.
+
+Settings:
+
+CleverUserTags: Gameplay tags used by this user (e.g., "Engineer" or "Security").
+SlotMustHaveAllTags: The tags a slot must possess to be usable by this user.
+SlotMustHaveAnyTags: The tags the slot can have for partial compatibility.
+SlotsCantHaveTags: Tags the slot should not have to be used by this user.
+CleverSlotReference: Reference to the slot the user is attempting to use.
+ClaimedCleverSlotReference: Reference to the currently claimed slot.
+Event Dispatchers:
+
+OnUserClaimed: Triggered when the user claims a slot.
+OnUserOccupied: Triggered when the user occupies a slot.
+OnUserUnclaimed: Triggered when the user unclaims a slot.
+OnUserUnoccupied: Triggered when the user unoccupies a slot.
+
+***
+
+### 4. CleverObjectsSubsystem
+
+The CleverObjectsSubsystem manages all active CleverSlots and handles the search and retrieval of available slots for actors. It maintains references to all slots within the game world and provides functionality to find available, occupied, or nearest slots based on various conditions.
+
+Subsystem Features:
+
+Tag Container: Contains a set of tags that all users can use.
+AllUsersCanUseTags: This tag container can be updated at runtime to include additional tags that all users are allowed to use.
+
+***
+
+Interfaces
+
+***
+
+### 1. CleverObjectsInterface
+Used by actors (such as beds or chairs) to add logic for whether a slot can be used by an actor. The interface is typically used to handle special conditions such as the time of day or other environmental factors.
+
+Function:
+
+CanActorWithSlotsBeUsedByAnActor (bool): Checks whether the actor with slots can be used by a specific actor. For example, if it’s day, you may prevent a bed from being used.
+
+### 2. CleverUserInterface
+Used by actors like NPCs or players to add custom logic when interacting with CleverSlots. This is typically used to check conditions such as whether the user has access to certain areas or if they meet specific requirements for using a slot.
+
+Function:
+
+CanUserUseCleverSlotOnAnActor (bool): Determines whether a user can interact with a specific slot based on various factors (e.g., can the user open all doors to reach the slot?).
