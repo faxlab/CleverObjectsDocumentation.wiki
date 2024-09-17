@@ -99,34 +99,20 @@ AllUsersCanUseTags Container: Contains a set of tags that all users can use. Thi
 
 Functions to use:
 
-### * UseCleverSlot
-Uses a CleverSlot with an actor, optionally overriding the duration.
-### * FindUsableCleverSlotsOnAnActor
-Finds usable CleverSlots on a specified actor.
-### * StopUsingCleverSlot
-Stops using a CleverSlot, with an option to specify if it was successful.
-### * FindActorsWithCleverSlots
-Finds actors with CleverSlots within a specified radius and other criteria.
-### * IsActorUsingCleverObject
-Checks if an actor is using a CleverObject.
-### * CanUserUseCleverSlot
-Checks if an actor can use a specified CleverSlot.
-### * StopAllCleverSlots
-Stops all CleverSlots, with an option to specify if it was successful.
-### * StopUsingCleverSlots
-Stops using multiple CleverSlots for multiple actors, with an option to specify if it was successful.
-### * UnclaimCleverSlots
-Unclaims multiple CleverSlots for multiple actors.
-### * GetAllCleverSlots
-Gets all CleverSlots.
-### * GetAvailableCleverSlots
-Gets available CleverSlots based on specified tags.
-### * GetOccupiedCleverSlots
-Gets occupied CleverSlots based on specified tags.
-### * FindActorsWithSlotsForSpecificActor
-Finds actors with slots for a specific actor within a specified radius and other criteria.
-### * GetClosestCleverSlotFromActorsWithSlots
-Gets the closest CleverSlot from a list of actors with slots based on a specified location.
+* UseCleverSlot: Uses a CleverSlot with an actor, optionally overriding the duration
+* FindUsableCleverSlotsOnAnActor: Finds usable CleverSlots on a specified actor
+* StopUsingCleverSlot: Stops using a CleverSlot, with an option to specify if it was successful
+* FindActorsWithCleverSlots: Finds actors with CleverSlots within a specified radius and other criteria
+* IsActorUsingCleverObject: Checks if an actor is using a CleverObject
+* CanUserUseCleverSlot: Checks if an actor can use a specified CleverSlot
+* StopAllCleverSlots: Stops all CleverSlots, with an option to specify if it was successful
+* StopUsingCleverSlots: Stops using multiple CleverSlots for multiple actors, with an option to specify if it was successful
+* UnclaimCleverSlots: Unclaims multiple CleverSlots for multiple actors
+* GetAllCleverSlots: Gets all CleverSlots
+* GetAvailableCleverSlots: Gets available CleverSlots based on specified tags
+* GetOccupiedCleverSlots: Gets occupied CleverSlots based on specified tags
+* FindActorsWithSlotsForSpecificActor: Finds actors with slots for a specific actor within a specified radius and other criteria
+* GetClosestCleverSlotFromActorsWithSlots: Gets the closest CleverSlot from a list of actors with slots based on a specified location
 
 ***
 
