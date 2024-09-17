@@ -84,11 +84,11 @@ This component is added to players or NPCs to enable interaction with CleverSlot
 The CleverObjectsSubsystem manages all active CleverSlots and handles the search and retrieval of available slots for actors. It maintains references to all slots within the game world and provides functionality to find available, occupied, or nearest slots based on various conditions.
 All needed functions are rerouted through CleverObjectsBPFuncLib Function library so you don't need to get the CleverObjectsSubsystem everytime.
 
-![image](https://github.com/user-attachments/assets/ee936df3-6cfc-46c2-90a1-1d23aadecd49)
-
 ### Subsystem Features:
 
 AllUsersCanUseTags Container: Contains a set of tags that all users can use. This tag container can be updated at runtime to include additional tags that all users are allowed to use.
+![image](https://github.com/user-attachments/assets/ee936df3-6cfc-46c2-90a1-1d23aadecd49)
+
 
 ***
 
