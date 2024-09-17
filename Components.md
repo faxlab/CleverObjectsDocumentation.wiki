@@ -43,8 +43,8 @@ OnActionTick: Continuously triggered throughout the action (e.g., for updates ev
 
 ***
 
-3. CleverObjectsUser Component
-***
+### 3. CleverObjectsUser Component
+
 
 This component is added to players or NPCs to enable interaction with CleverSlots. It contains a tag container that determines which slots the actor can interact with and manages the claiming and usage of slots.
 
