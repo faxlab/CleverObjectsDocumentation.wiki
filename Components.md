@@ -6,24 +6,25 @@ This is the primary component added to an actor (e.g., a chair or bed) to define
 ![image](https://github.com/user-attachments/assets/064d22e5-482d-4142-b279-da5a1e93f5e9)
 
 
-Settings:
+### Settings:
 
-ActionClass: The class of the action performed when the slot is used.
-ActionDurationOverride: Optionally override the action's duration.
-ActionDurationVarianceOverride: Override variance in the action's duration.
-bCanBeUsedTwiceInARowBySameActor: Determines if the same actor can use the slot consecutively.
-AcceptableNavigationRadius: The radius for navigable area around the slot.
-bUseBoxCollision: Enable box collision for slot interactions.
-BoxCollisionSize: Specify the size of the box collision area.
-bAutoUseWhenClaimed: Automatically use the slot when claimed.
-bAutoUseOnlyAI: Restrict auto-use of the slot to AI characters only.
-Event Dispatchers:
+* ActionClass: The class of the action performed when the slot is used.
+* ActionDurationOverride: Optionally override the action's duration.
+* ActionDurationVarianceOverride: Override variance in the action's duration.
+* bCanBeUsedTwiceInARowBySameActor: Determines if the same actor can use the slot consecutively.
+* AcceptableNavigationRadius: The radius for navigable area around the slot.
+* bUseBoxCollision: Enable box collision for slot interactions.
+* BoxCollisionSize: Specify the size of the box collision area.
+* bAutoUseWhenClaimed: Automatically use the slot when claimed.
+* bAutoUseOnlyAI: Restrict auto-use of the slot to AI characters only.
 
-OnSlotOccupied: Triggered when the slot is occupied.
-OnSlotUnoccupied: Triggered when the slot is unoccupied.
-OnSlotClaimed: Triggered when the slot is claimed.
-OnSlotUnclaimed: Triggered when the slot is unclaimed.
-OnSlotOverlapped: Triggered when another object overlaps with the slot.
+### Event Dispatchers:
+
+* OnSlotOccupied: Triggered when the slot is occupied.
+* OnSlotUnoccupied: Triggered when the slot is unoccupied.
+* OnSlotClaimed: Triggered when the slot is claimed.
+* OnSlotUnclaimed: Triggered when the slot is unclaimed.
+* OnSlotOverlapped: Triggered when another object overlaps with the slot.
 
 ***
 
