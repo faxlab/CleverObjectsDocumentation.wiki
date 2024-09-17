@@ -1,4 +1,4 @@
-Welcome to the CleverObjectsDocumentation wiki!
+# Welcome to the CleverObjectsDocumentation wiki!
 
 The Clever Objects system is a custom implementation similar to Unreal Engine’s Smart Objects, designed to allow both AI NPCs and Players to interact with in-game objects through predefined slots. Unlike Unreal’s SmartObjects, Clever Objects supports non-AI characters and doesn't require WorldPartition to be enabled.
 
@@ -10,11 +10,11 @@ The system also allows developers to add additional conditions via interfaces, s
 
 ### How the Clever Objects Plugin Works:
 
-
-
 The Clever Objects plugin is a system for creating interactive object slots that can be used by both AI NPCs and players. It allows characters to perform actions like sitting, using a computer, or sleeping, with conditions managed via GameplayTags and custom logic.
 
-Core Workflow:
+***
+
+### Core Workflow:
 
 Define Slots on Actors:
 
