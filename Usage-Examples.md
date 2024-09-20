@@ -71,3 +71,15 @@ All bound events have to be unbound when task finishes or as soon as possible be
 ![image](https://github.com/user-attachments/assets/3d05ef3e-f3a3-4eda-a22c-cc96c03e7f96)
 
 Here is full Blueprint code https://blueprintue.com/blueprint/2nam6_88/
+
+***
+
+# State Tree
+
+State trees can be done in same way like Behavior Tree. 
+Here is an example of how State Tree looks:
+
+![image](https://github.com/user-attachments/assets/e9983c95-49bf-499f-9bf2-ede3af8d3c84)
+
+The Blueprint code is pretty much the same like from Behavior Tree
+Here is the code for STT_FindAndUseCleverObject https://blueprintue.com/blueprint/j2f2dxoh/
