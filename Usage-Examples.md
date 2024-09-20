@@ -19,7 +19,8 @@ Set the Montage
 ![image](https://github.com/user-attachments/assets/01768d6e-c6e1-4538-a6bd-1c7097c412c1)
 
 ***
-Select our Class on the slot
+Select our Class on the slot and lets test it out by selecting AutoClaimOnOverlap and AutoUseWhenClaimed. This will make our character do the action when we overlap with the slot.
 
-![image](https://github.com/user-attachments/assets/3b07db45-66bb-465b-bec9-16a625cbab78)
+![image](https://github.com/user-attachments/assets/66f307c3-c788-49b2-bd79-49850221ea5e)
+![UnrealEditor_vkU3AAFU09](https://github.com/user-attachments/assets/4097c6f1-f4fb-4c55-8283-ba5a137fe94a)
 
