@@ -34,6 +34,10 @@ To tell which certain users can use what certain objects CleverObjectsSubsystem 
 ![image](https://github.com/user-attachments/assets/91a4ed27-fba0-4a33-a906-50e05f6e304b)
 
 CleverSlots also grant custom tags or their own tags during Occupied state or can grant them permanently
+We can also add tags that all users can use to plugins settings in Project Settings or simply add them during gameplay via CleverObjectsSubsystem
+![image](https://github.com/user-attachments/assets/625385d7-50e9-4ab1-bfe4-e5016d91d235)
+![image](https://github.com/user-attachments/assets/db7ae39b-e7fd-4b69-ac9a-6c7214bbd154)
+
 
 ***
 
