@@ -36,7 +36,7 @@ Here is an example of how a simple Behavior Tree looks
 
 ***
 
-First we will find valid NavMesh location and move our character to the NavMesh using BTT_FindUnsticLocation. After that we find random location using BTT_FindRandomLocation move our NPC to add some randomness
+First we will find valid NavMesh location and move our character to the NavMesh using BTT_FindUnstickLocation. After that we find random location using BTT_FindRandomLocation move our NPC to add some randomness
 
 Here is an example of how BTT_FindUnsticLocation works. This is a good practice to avoid our characters stopping if they walk off the navmesh
 
@@ -48,3 +48,18 @@ This is how BTT_FindAndUseCleverSlot works:
 We use FindActorsWithSlotsForSpecificActor to find all slots withn radius from the location with GameplayTags from our NPCs and CleverSlots
 ![image](https://github.com/user-attachments/assets/4213557b-e037-4f5c-be1c-fd9e171e4d0c)
 
+Bind to the Overlap event of CleverSlot and Claim it. We need to bind Overlap before we Claim the slot for a scenario when we claim the slot when our NPCs is already overlapping the slot.
+
+![image](https://github.com/user-attachments/assets/bdfd5f54-6153-4575-a809-1dded0cb59ba)
+
+We also need to bind to all other events from the CleverSlot for scenarios where if it gets Claimed or destroyed while we move towards it. Then move our NPC to the location of the slot
+
+![image](https://github.com/user-attachments/assets/4f238e81-5ec1-4439-b498-3815032c6470)
+
+Use the slot when we reach and overlap it
+
+![image](https://github.com/user-attachments/assets/28e8f485-a479-4e37-9436-193e1c331f8f)
+
+When the Action stops and out slot gets Unoccupied, we finish our task successfully
+
+![image](https://github.com/user-attachments/assets/53439e97-0ea2-4b7e-a6b4-ca3cd73bc2ca)
