@@ -12,6 +12,7 @@ Next step is to create action that will be used when user uses the slot. In this
 ![image](https://github.com/user-attachments/assets/27a044e6-8f28-4821-930b-c604ef9d08e2)
 
 Set the Montage
+
 ![image](https://github.com/user-attachments/assets/01768d6e-c6e1-4538-a6bd-1c7097c412c1)
 ***
 select our Class on the slot
