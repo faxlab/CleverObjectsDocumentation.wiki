@@ -10,6 +10,7 @@ Adjust its overlap radius (good practice is to make sure overlap volume is inter
 ***
 Next step is to create action that will be used when user uses the slot. In this case we want to play an Animation Montage of using the computer. We will use CA_MoveAndPlayMontage CleverAction class
 ![image](https://github.com/user-attachments/assets/27a044e6-8f28-4821-930b-c604ef9d08e2)
+
 Set the Montage
 ![image](https://github.com/user-attachments/assets/01768d6e-c6e1-4538-a6bd-1c7097c412c1)
 ***
