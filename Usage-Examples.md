@@ -99,6 +99,11 @@ Then we override the Function:
 
 ![image](https://github.com/user-attachments/assets/fd19a86b-a884-4c83-a700-42fd05cb0345)
 
+Lets see how logic in BP_StudioLight works. It will output False if it is day and True if it is night. Also If it is off and it is day, it will output false and vice versa. During day/night cycle NPCs will turn on or off lights if its day or night. This check is performed when finding slots for actors or trying to use them.
+Here is how BP_StudioLight is handling request if it can be used:
 
-Here is how BP_Bed is handling request if it can be used:
+![image](https://github.com/user-attachments/assets/515f2d16-17e5-4a2e-b856-f1d0067be90a)
+
+
+
 
