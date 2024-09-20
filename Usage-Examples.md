@@ -26,6 +26,17 @@ Select our Class on the slot and lets test it out by selecting AutoClaimOnOverla
 
 ***
 
+# GameplayTags
+
+To tell which certain users can use what certain objects CleverObjectsSubsystem uses GameplayTags. Both on CleverObjectsUser component in our Characters and on the CleverSlot.
+
+![image](https://github.com/user-attachments/assets/b7e7391a-f910-4649-b16f-bc1fa56e4e6d)
+![image](https://github.com/user-attachments/assets/91a4ed27-fba0-4a33-a906-50e05f6e304b)
+
+CleverSlots also grant custom tags or their own tags during Occupied state or can grant them permanently
+
+***
+
 # Behavior Tree
 
 To make our NPCs go and actually use CleverSlots we need to make Behavior Tree and Behavior Tree Task
