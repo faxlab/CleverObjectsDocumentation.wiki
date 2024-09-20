@@ -117,4 +117,7 @@ For that we implement CleverUserInterface for our NPC and override the CanUserUs
 
 ![image](https://github.com/user-attachments/assets/b745d52d-ffd4-43fa-aa7a-70acc1ae70eb)
 
+In this case we are checking if the NPC can reach the Slot based on custom Sectors logic involving going through different sectors doors
+
+![image](https://github.com/user-attachments/assets/9b0e04db-b0c8-4e6c-8aba-11b2d0d158cf)
 
