@@ -19,7 +19,7 @@ Set the Montage
 ![image](https://github.com/user-attachments/assets/01768d6e-c6e1-4538-a6bd-1c7097c412c1)
 
 ***
-select our Class on the slot
+Select our Class on the slot
 
 ![image](https://github.com/user-attachments/assets/3b07db45-66bb-465b-bec9-16a625cbab78)
 
