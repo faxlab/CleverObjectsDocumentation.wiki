@@ -122,7 +122,7 @@ Lets see how logic in BP_StudioLight works. It will output False if it is day an
 
 Here is how BP_StudioLight is handling request if it can be used:
 
-![image](https://github.com/user-attachments/assets/515f2d16-17e5-4a2e-b856-f1d0067be90a)
+![image](https://github.com/user-attachments/assets/bee2f105-f115-49a2-871e-b39108e0d2dd)
 
 ***
 
