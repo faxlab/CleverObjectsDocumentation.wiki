@@ -41,7 +41,9 @@ We can also add tags that all users can use to plugins settings in Project Setti
 
 ***
 
-# Behavior Tree
+# AI Logic
+
+## Behavior Tree
 
 To make our NPCs go and actually use CleverSlots we need to make Behavior Tree and Behavior Tree Task
 
@@ -79,17 +81,11 @@ When the Action stops and out slot gets Unoccupied, we finish our task successfu
 
 ![image](https://github.com/user-attachments/assets/53439e97-0ea2-4b7e-a6b4-ca3cd73bc2ca)
 
-### Important note:
-
-All bound events have to be unbound when task finishes or as soon as possible because task objects don't get destroyed after task finishes. 
-
-![image](https://github.com/user-attachments/assets/3d05ef3e-f3a3-4eda-a22c-cc96c03e7f96)
-
 Here is full Blueprint code https://blueprintue.com/blueprint/2nam6_88/
 
 ***
 
-# State Tree
+## State Tree
 
 State trees can be done in same way like Behavior Tree. 
 Here is an example of how State Tree looks:
@@ -98,6 +94,12 @@ Here is an example of how State Tree looks:
 
 The Blueprint code is pretty much the same like from Behavior Tree
 Here is the code for STT_FindAndUseCleverObject https://blueprintue.com/blueprint/j2f2dxoh/
+
+### Important note:
+
+All bound events have to be unbound when task finishes or as soon as possible because task objects don't get destroyed after task finishes. 
+
+![image](https://github.com/user-attachments/assets/3d05ef3e-f3a3-4eda-a22c-cc96c03e7f96)
 
 ***
 
