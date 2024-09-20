@@ -83,3 +83,22 @@ Here is an example of how State Tree looks:
 
 The Blueprint code is pretty much the same like from Behavior Tree
 Here is the code for STT_FindAndUseCleverObject https://blueprintue.com/blueprint/j2f2dxoh/
+
+***
+
+# Custom conditions
+
+We can use CleverObjectsInterface for objects and CleverUserInterface for NPCs to create certain use conditions based on for example time of day or if player has access to certain room.
+
+To use these interfaces we must Add them in our Class Defaults:
+
+![image](https://github.com/user-attachments/assets/dee2f3b9-9ba3-4599-bae5-28cbdd82eb03)
+
+
+Then we override the Function:
+
+![image](https://github.com/user-attachments/assets/fd19a86b-a884-4c83-a700-42fd05cb0345)
+
+
+Here is how BP_Bed is handling request if it can be used:
+
