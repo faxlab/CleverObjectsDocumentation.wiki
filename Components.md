@@ -17,6 +17,8 @@ This is the primary component added to an actor (e.g., a chair or bed) to define
 * bUseBoxCollision: Enable box collision for slot interactions.
 * BoxCollisionSize: Specify the size of the box collision area.
 * bAutoUseWhenClaimed: Automatically use the slot when claimed.
+* bAutoUseOnlyAI: Restrict auto-use of the slot to AI characters only.
+
 
 ### Event Dispatchers:
 
