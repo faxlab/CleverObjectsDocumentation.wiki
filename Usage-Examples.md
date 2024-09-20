@@ -90,20 +90,31 @@ Here is the code for STT_FindAndUseCleverObject https://blueprintue.com/blueprin
 
 We can use CleverObjectsInterface for objects and CleverUserInterface for NPCs to create certain use conditions based on for example time of day or if player has access to certain room.
 
+## Custom condition for object
+
 To use these interfaces we must Add them in our Class Defaults:
 
 ![image](https://github.com/user-attachments/assets/dee2f3b9-9ba3-4599-bae5-28cbdd82eb03)
 
 
-Then we override the Function:
+Then we override the Function CanActorWithSlotsBeUsedByAnActor:
 
 ![image](https://github.com/user-attachments/assets/fd19a86b-a884-4c83-a700-42fd05cb0345)
 
 Lets see how logic in BP_StudioLight works. It will output False if it is day and True if it is night. Also If it is off and it is day, it will output false and vice versa. During day/night cycle NPCs will turn on or off lights if its day or night. This check is performed when finding slots for actors or trying to use them.
+
 Here is how BP_StudioLight is handling request if it can be used:
 
 ![image](https://github.com/user-attachments/assets/515f2d16-17e5-4a2e-b856-f1d0067be90a)
 
+***
 
+## Custom condition for NPC
+
+We can also perform this check based on NPCs properties. For example can it go through all doors to reach a slot.
+
+For that we implement CleverUserInterface for our NPC and override the CanUserUseCleverSlotOnAnActor
+
+![image](https://github.com/user-attachments/assets/b745d52d-ffd4-43fa-aa7a-70acc1ae70eb)
 
 
