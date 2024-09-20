@@ -1,34 +1,14 @@
 # Welcome to the CleverObjectsDocumentation wiki!
 
-The Clever Objects system is a custom implementation similar to Unreal Engine’s Smart Objects, designed to allow both AI NPCs and Players to interact with in-game objects through predefined slots. Unlike Unreal’s SmartObjects, Clever Objects supports non-AI characters and doesn't require WorldPartition to be enabled and is in general not as complicated.
+The Clever Objects system is a flexible and efficient plugin designed to bring life to NPCs and environment with celver slot based actions using in-game objects. Inspired by Unreal Engine’s Smart Objects, Clever Objects offers several advantages, including support for both AI and non-AI characters, and it functions without the need for WorldPartition, and in general easier to implement.
 
-Clever Objects facilitates dynamic behaviors where NPCs or players perform actions such as sitting in chairs, using computers, or sleeping in beds. These actions are slot-based and defined through GameplayTags, which help govern the conditions under which certain NPCs or players can interact with these objects. For example, only security NPCs can occupy "Guard" slots, while engineers may use slots tagged for "Computer Interaction."
-
-The system also allows developers to add additional conditions via interfaces, such as restricting the use of a bed during the day or ensuring users can unlock all doors leading to a Clever Object.
+This system creates interactions where characters engage with objects, such as chairs, computers, or beds, through predefined "slots." These slots are managed using GameplayTags, which govern which characters can interact with specific objects. For example, only security NPCs might be allowed to use a "Guard" slot, while engineers could access a slot tagged for "Computer Interaction."
 
 ***
 
 # Core Workflow:
 
-Define Slots on Actors:
-
-Add the CleverSlot component to objects (e.g., chair, bed) to create an interactive "slot."
-Specify the action to perform when the slot is used (e.g., sit down).
-
-Actors Claim and Use Slots:
-
-Characters (NPCs or players) with the CleverObjectsUser component can Claim and then Use CleverSlots.
-Slots are searched and claimed based on GameplayTags in CleverUserComponent and/or CleverSlot, ensuring only certain types of users can use specific slots.
-
-Action Execution:
-
-When a slot is claimed, an associated CleverAction is triggered, which controls the behavior (e.g., playing an animation).
-The action continues for a defined duration or can end based on custom conditions.
-
-Dynamic Conditions:
-
-Using CleverObjectsInterface and CleverUserInterface, developers can add extra conditions (e.g., time of day or access to doors) for when slots can be used.
-
-Subsystem Management:
-
-The CleverObjectsSubsystem manages all active slots and allows the system to search for available slots and match them with eligible users using GameplayTags in real time.
+* Defining Slots on Objects: Developers add the CleverSlot component to in-game objects (e.g., chairs, computers) to create interactive slots. Each slot specifies the action to be performed when occupied, such as playing Animation Montage of sitting or using a terminal.
+* Claiming and Using Slots: Characters with the CleverObjectsUser component can search for, claim, and use available slots. The system ensures that only characters with matching GameplayTags or specified conditions can use a particular slot, creating controlled and purposeful interactions.
+* Executing Actions: Once a slot is claimed and then used, a corresponding CleverAction is triggered, governing the character’s behavior—such as animations or interactions. These actions can run for a predefined duration or conclude based on custom criteria.
+* Dynamic Conditions: Using interfaces like CleverObjectsInterface and CleverUserInterface, developers can impose additional conditions for slot usage. This might include time-of-day restrictions or ensuring the character has unlocked access to the relevant areas.
