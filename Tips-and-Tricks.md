@@ -28,3 +28,12 @@ Or we can do it for all our animations at once using Edit Selection in a Propert
 There is still some ability to move left like jumping, which we can check using Is Playing Anim Root Motion node 
 
 ![image](https://github.com/user-attachments/assets/7c5a13e0-15d0-4cb3-a5b1-3206731421d4)
+
+***
+
+# Debug Options
+
+To enable or disable the slot Visual Mesh from showing, open Project Settings>Plugins>Clever Objects Settings and change Show Visual Mesh in Game 
+
+![image](https://github.com/user-attachments/assets/b663e4d6-fa42-4050-af4f-c61482e08e6d)
+![image](https://github.com/user-attachments/assets/ecdf3606-6020-4b13-b579-a2d382d9e180)
