@@ -12,3 +12,4 @@ When character exists CleverObject we see if there are no more CleverObjects ove
 ![image](https://github.com/user-attachments/assets/35241917-60a1-49a0-aaff-afd80cb454eb)
 
 
+
