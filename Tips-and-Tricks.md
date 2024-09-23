@@ -1,3 +1,4 @@
+# Managing collisions with objects when doing actions or playing montages
 
 During CA_MoveAndPlayMontage Action player is moved to something like a chair which normally has collision, so we need to disable character and the chair from colliding or else player will not move directly on the chair. 
 So we can disable Characters Capsule from colliding with WorldDynamic objects (which in the example project, all Actors with Clever Slots are configured to have).
@@ -10,6 +11,21 @@ After the end of the action, character will still be able to walk through the me
 When character exists CleverObject we see if there are no more CleverObjects overlapping and if so, we set capsule to block WorldDynamic again.
 
 ![image](https://github.com/user-attachments/assets/35241917-60a1-49a0-aaff-afd80cb454eb)
+
+***
+
+# Stopping character movement during Montages
+
+To avoid our characters moving while the Montage is playing we can simply enable "Root Motion Animation" in Animation Asset Details
+
+![image](https://github.com/user-attachments/assets/21d9e79d-9848-437f-825e-87709b130b50)
+
+Or we can do it for all our animations at once using Edit Selection in a Property Matrix
+
+![image](https://github.com/user-attachments/assets/c3f76230-3c87-43b6-819a-16c5aa7db584)
+![image](https://github.com/user-attachments/assets/d5d91216-5a95-4e14-abd7-e7801d74aaab)
+
+
 
 
 
