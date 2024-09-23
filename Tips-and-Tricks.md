@@ -25,7 +25,6 @@ Or we can do it for all our animations at once using Edit Selection in a Propert
 ![image](https://github.com/user-attachments/assets/c3f76230-3c87-43b6-819a-16c5aa7db584)
 ![image](https://github.com/user-attachments/assets/d5d91216-5a95-4e14-abd7-e7801d74aaab)
 
+There is still some ability to move left like jumping, which we can check using Is Playing Anim Root Motion node 
 
-
-
-
+![image](https://github.com/user-attachments/assets/7c5a13e0-15d0-4cb3-a5b1-3206731421d4)
