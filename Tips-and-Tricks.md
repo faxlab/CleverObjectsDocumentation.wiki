@@ -5,7 +5,7 @@ So we can disable Characters Capsule from colliding with WorldDynamic objects (w
 To do that, we can make a base class for our clever objects which will disable the collision when some actor starts using it.
 To be able to detect when player stops colliding with CleverObjects we also have an array inside the character that contains all currently overlapping CleverObjects.
 
-![image](https://github.com/user-attachments/assets/c4254956-e6af-4fcb-8609-052fe3ba5bcf)
+![image](https://github.com/user-attachments/assets/f4c2e07a-dedf-4658-b066-afebbf011d4c)
 
 After the end of the action, character will still be able to walk through the meshes, until the character stops colliding
 When character exists CleverObject we see if there are no more CleverObjects overlapping and if so, we set capsule to block WorldDynamic again.
